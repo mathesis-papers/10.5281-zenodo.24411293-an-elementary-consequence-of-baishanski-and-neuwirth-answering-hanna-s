@@ -31,6 +31,7 @@
     "concept_doi": "10.5281/zenodo.24411293",
     "current_version": 4,
     "doi": "10.5281/zenodo.24411294",
+    "kind": "note",
     "lean_source": {
       "revision": "6bdbb68454659fcccffc7607b5fc292b2ff2fcdf",
       "url": "https://github.com/the-omega-institute/trureturing/blob/6bdbb68454659fcccffc7607b5fc292b2ff2fcdf/D5/S3/Analytic/Polynomial/A195417RootLimit.lean"
@@ -55,10 +56,12 @@
     "title": "An elementary consequence of Baishanski and Neuwirth answering Hanna's coefficient root-limit question",
     "versions": [
       {
+        "changelog": null,
         "previous_version": null,
         "published_on": "2026-11-23T07:02:41.061901460Z",
         "revision": "4",
-        "version": 4
+        "version": 4,
+        "version_label": null
       }
     ],
     "work": "oeis-a195417-absolute-coefficient-root-limit"
