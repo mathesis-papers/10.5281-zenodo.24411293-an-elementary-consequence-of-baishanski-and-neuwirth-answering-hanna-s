@@ -40,9 +40,9 @@
     "manuscript/verification.json": "cf9637d4f62eedb9b47c5bee86cde76b26bbb049803028c97121676912ccf887",
     "manuscript/verify-siblings.py": "9f27e71ca73ac05446c3397d6db658aa75a8b69b4be387b28326b90be86dd51b",
     "manuscript/verify.py": "c32e8236e65792af4fe66d4b8cb14cc6bb71d2c1d4439605b2d5f8f52efb56cc",
-    "paper.json": "4394f7e29fea37e61c37e28c590111c2ab854a6f7eb0f205a3721f087ee49f9e",
+    "paper.json": "27193a9d9ddd6a198571df0dae11a4d995c551b03b0acd49e98ad6ff3f446cbb",
     "paper.pdf": "d0a022ba1471828796e41976b4ac783a21b426abacd7664afdebc4b00ed1d4f4",
     "source.archive": "af4114f2fad1aa840b12e5d6037c0e94c0f40a2b02b9564a9c9d638eeb296655"
   },
-  "snapshot_identity": "b47723397fee8a405173cdec51aa79dbdf0f48c4ab43a8142912892f15cc0f76"
+  "snapshot_identity": "e30cb0de3d6d7bfe647731af2d994896d2566fec8cebaa7ac93d7c024983cfbc"
 }
